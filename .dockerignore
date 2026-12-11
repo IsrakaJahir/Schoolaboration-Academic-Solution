@@ -1,0 +1,11 @@
+node_modules
+.next
+data
+storage*
+legacy-php
+docs
+tests
+playwright-report
+test-results
+.git
+.env*
